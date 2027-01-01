@@ -2,7 +2,7 @@
   "meta": {
     "version": 2,
     "methodVersion": "PROJECT_UNIT_PRICE_V2",
-    "lastAttemptAt": "2027-01-01T07:38:26+07:00",
+    "lastAttemptAt": "2027-01-01T15:22:52+07:00",
     "cadence": "one record per source month",
     "note": "Repeated collection of the same source month does not create additional time observations."
   },
@@ -38,7 +38,7 @@
       {
         "sourcePeriod": "2027-01",
         "price": 73.36,
-        "checkedAt": "2027-01-01T07:38:26+07:00",
+        "checkedAt": "2027-01-01T15:22:52+07:00",
         "source": "OneHousing",
         "url": "https://onehousing.vn/phan-tich/du-an/can-ho-biet-thu-lien-ke-du-an-Vinhomes-Ocean-Park.877",
         "metric": "PROJECT_POPULAR_UNIT_PRICE",
@@ -85,7 +85,7 @@
       {
         "sourcePeriod": "2027-01",
         "price": 93.11,
-        "checkedAt": "2027-01-01T07:38:26+07:00",
+        "checkedAt": "2027-01-01T15:22:52+07:00",
         "source": "OneHousing",
         "url": "https://onehousing.vn/phan-tich/du-an/can-ho-chung-cu-du-an-Vinhomes-Smart-City.102",
         "metric": "PROJECT_POPULAR_UNIT_PRICE",
@@ -132,7 +132,7 @@
       {
         "sourcePeriod": "2027-01",
         "price": 109.08,
-        "checkedAt": "2027-01-01T07:38:26+07:00",
+        "checkedAt": "2027-01-01T15:22:52+07:00",
         "source": "OneHousing",
         "url": "https://onehousing.vn/phan-tich/du-an/can-ho-chung-cu-du-an-Masteri-West-Heights.10",
         "metric": "PROJECT_POPULAR_UNIT_PRICE",
@@ -179,7 +179,7 @@
       {
         "sourcePeriod": "2027-01",
         "price": 91.2,
-        "checkedAt": "2027-01-01T07:38:26+07:00",
+        "checkedAt": "2027-01-01T15:22:52+07:00",
         "source": "OneHousing",
         "url": "https://onehousing.vn/phan-tich/du-an/can-ho-chung-cu-du-an-Vinhomes-Times-City.136",
         "metric": "PROJECT_POPULAR_UNIT_PRICE",
@@ -226,7 +226,7 @@
       {
         "sourcePeriod": "2027-01",
         "price": 98.42,
-        "checkedAt": "2027-01-01T07:38:26+07:00",
+        "checkedAt": "2027-01-01T15:22:52+07:00",
         "source": "OneHousing",
         "url": "https://onehousing.vn/phan-tich/du-an/can-ho-chung-cu-du-an-Vinhomes-Royal-City.634",
         "metric": "PROJECT_POPULAR_UNIT_PRICE",
@@ -273,7 +273,7 @@
       {
         "sourcePeriod": "2027-01",
         "price": 105.42,
-        "checkedAt": "2027-01-01T07:38:26+07:00",
+        "checkedAt": "2027-01-01T15:22:52+07:00",
         "source": "OneHousing",
         "url": "https://onehousing.vn/phan-tich/du-an/can-ho-chung-cu-du-an-Vinhomes-Skylake.939",
         "metric": "PROJECT_POPULAR_UNIT_PRICE",
@@ -320,7 +320,7 @@
       {
         "sourcePeriod": "2027-01",
         "price": 196.1,
-        "checkedAt": "2027-01-01T07:38:26+07:00",
+        "checkedAt": "2027-01-01T15:22:52+07:00",
         "source": "OneHousing",
         "url": "https://onehousing.vn/phan-tich/du-an/can-ho-chung-cu-du-an-Vinhomes-Metropolis.1061",
         "metric": "PROJECT_POPULAR_UNIT_PRICE",
@@ -367,7 +367,7 @@
       {
         "sourcePeriod": "2027-01",
         "price": 59.3,
-        "checkedAt": "2027-01-01T07:38:26+07:00",
+        "checkedAt": "2027-01-01T15:22:52+07:00",
         "source": "OneHousing",
         "url": "https://onehousing.vn/phan-tich/du-an/can-ho-chung-cu-du-an-Goldmark-City.68",
         "metric": "PROJECT_POPULAR_UNIT_PRICE",
@@ -414,7 +414,7 @@
       {
         "sourcePeriod": "2027-01",
         "price": 79.41,
-        "checkedAt": "2027-01-01T07:38:26+07:00",
+        "checkedAt": "2027-01-01T15:22:52+07:00",
         "source": "OneHousing",
         "url": "https://onehousing.vn/phan-tich/du-an/can-ho-chung-cu-du-an-Sunshine-City.750",
         "metric": "PROJECT_POPULAR_UNIT_PRICE",
@@ -461,7 +461,7 @@
       {
         "sourcePeriod": "2027-01",
         "price": 98.22,
-        "checkedAt": "2027-01-01T07:38:26+07:00",
+        "checkedAt": "2027-01-01T15:22:52+07:00",
         "source": "OneHousing",
         "url": "https://onehousing.vn/phan-tich/du-an/can-ho-chung-cu-du-an-Mipec-Rubik-360.610",
         "metric": "PROJECT_POPULAR_UNIT_PRICE",
@@ -508,7 +508,7 @@
       {
         "sourcePeriod": "2027-01",
         "price": 81.74,
-        "checkedAt": "2027-01-01T07:38:26+07:00",
+        "checkedAt": "2027-01-01T15:22:52+07:00",
         "source": "OneHousing",
         "url": "https://onehousing.vn/phan-tich/du-an/can-ho-chung-cu-du-an-Vinhomes-Gardenia.867",
         "metric": "PROJECT_POPULAR_UNIT_PRICE",
@@ -555,7 +555,7 @@
       {
         "sourcePeriod": "2027-01",
         "price": 79.89,
-        "checkedAt": "2027-01-01T07:38:26+07:00",
+        "checkedAt": "2027-01-01T15:22:52+07:00",
         "source": "OneHousing",
         "url": "https://onehousing.vn/phan-tich/du-an/can-ho-chung-cu-du-an-The-Zei.1046",
         "metric": "PROJECT_POPULAR_UNIT_PRICE",
@@ -602,7 +602,7 @@
       {
         "sourcePeriod": "2027-01",
         "price": 61.41,
-        "checkedAt": "2027-01-01T07:38:26+07:00",
+        "checkedAt": "2027-01-01T15:22:52+07:00",
         "source": "OneHousing",
         "url": "https://onehousing.vn/phan-tich/du-an/can-ho-chung-cu-du-an-Ha-Noi-Homeland.354",
         "metric": "PROJECT_POPULAR_UNIT_PRICE",
@@ -649,7 +649,7 @@
       {
         "sourcePeriod": "2027-01",
         "price": 96.1,
-        "checkedAt": "2027-01-01T07:38:26+07:00",
+        "checkedAt": "2027-01-01T15:22:52+07:00",
         "source": "OneHousing",
         "url": "https://onehousing.vn/phan-tich/du-an/can-ho-chung-cu-du-an-Masteri-Grand-Avenue.1171",
         "metric": "PROJECT_POPULAR_UNIT_PRICE",
@@ -696,7 +696,7 @@
       {
         "sourcePeriod": "2027-01",
         "price": 76.65,
-        "checkedAt": "2027-01-01T07:38:26+07:00",
+        "checkedAt": "2027-01-01T15:22:52+07:00",
         "source": "OneHousing",
         "url": "https://onehousing.vn/phan-tich/du-an/can-ho-chung-cu-du-an-The-Senique-Hanoi.1181",
         "metric": "PROJECT_POPULAR_UNIT_PRICE",
